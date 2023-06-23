@@ -3,7 +3,7 @@
 ***
 
 ## Opdracht
-Wij moeten in een groepje van 4 een website gaan bouwen voor een opdrachtgever. Ik zit in een groepje met Tim, Tessa en Cathelijne. Wij moeten een website maken voor Sportiek. Hieronder de debriefing die we hebben gemaakt over de opdracht.
+Wij moeten in een groepje van 4 een website gaan bouwen voor een opdrachtgever. Ik zit in een groepje met Tim, Tessa en Cathelijne. Wij moeten een website maken voor Sportiek. Hieronder de debriefing die we hebben gemaakt over de opdracht. De opdracht maken we tijdens sprint 12, en de checkpoint moet op 23/06/2023 voltooid zijn.
 
 
 ***
